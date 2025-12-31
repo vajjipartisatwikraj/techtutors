@@ -32,7 +32,7 @@ A fast and lightweight text analysis tool built with React that provides instant
 
 ## 📸 Screenshots
 
-![TextUtils Interface](./public/logo512.png)
+![TextUtils Interface]((https://res.cloudinary.com/dpimdnvpr/image/upload/v1767169632/Screenshot_2025-12-31_135522_ffmb4h.png))
 *Clean and intuitive text analysis interface*
 
 ## 🛠️ Tech Stack
